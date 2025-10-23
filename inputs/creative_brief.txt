@@ -1,0 +1,4 @@
+- Thiết kế một tờ gấp (flyer) A4 gấp ba, chủ đề tuyên truyền nâng cao nhận thức về tác hại, hậu quả của chất kích thích (như ma tuý, rượu bia...) cho cộng đồng tại các điểm du lịch, bệnh viện, nơi công cộng.
+- Sản phẩm đầu ra là file thiết kế (PDF/JPG) đúng chuẩn in flyer A4 ba mảnh (mỗi mảnh ~10x21cm). 
+- Sản phẩm là hoàn toàn sáng tạo mới với AI thông qua AI API được cung cấp, đáp ứng đủ yêu cầu của đề, phù hợp quy định pháp lý và giáo dục, không cover hay sáng tác từ một sản phẩm có sẵn
+- Ngôn ngữ: tiếng Việt

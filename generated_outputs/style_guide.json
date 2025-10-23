@@ -1,0 +1,15 @@
+{
+    "theme": "Chọn Sự Sống, Đừng Chọn Lãng Quên",
+    "color_palette": {
+        "primary": "#0056b3",
+        "secondary": "#e0e0e0",
+        "accent": "#ffc107",
+        "text_dark": "#333333",
+        "text_light": "#ffffff"
+    },
+    "typography": {
+        "headline_font": "Arial Black",
+        "body_font": "Arial"
+    },
+    "art_style_description": "Phong cách đồ họa bán tả thực, sử dụng hình ảnh ẩn dụ mạnh như sợi dây đứt, chiếc lồng chim vỡ, hoặc mầm cây vươn lên từ vùng đất khô cằn để truyền tải thông điệp về sự nguy hiểm của chất kích thích và niềm hy vọng vào sự phục hồi. Kết hợp giữa nhiếp ảnh giàu cảm xúc và các yếu tố đồ họa vector tối giản, sắc nét."
+}

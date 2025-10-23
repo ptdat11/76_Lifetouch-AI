@@ -1,0 +1,70 @@
+{
+    "title": "Đừng Để Chất Kích Thích Viết Nên Hồi Kết Của Bạn",
+    "panels": [
+        {
+            "panel_id": 1,
+            "panel_name": "Bìa trước - Gây chú ý",
+            "title": "Chuyến đi này... sẽ đưa bạn về đâu?",
+            "content_points": [
+                "Một câu hỏi nhức nhối đặt trên nền hình ảnh ẩn dụ về một con đường vô định."
+            ],
+            "image_brief": "Một hình ảnh ấn tượng và tối giản. Một người trẻ tuổi đứng ở ngã ba đường, một con đường mờ ảo, nguy hiểm, con đường còn lại sáng sủa và rõ ràng. Phong cách bán tả thực, màu sắc u ám nhưng có một tia sáng hy vọng. Không có văn bản trong hình."
+        },
+        {
+            "panel_id": 2,
+            "panel_name": "Mặt gập vào - Giới thiệu vấn đề",
+            "title": "Những Con Số Không Biết Nói Dối",
+            "content_points": [
+                "Mỗi năm, hàng ngàn gia đình tan vỡ vì chất kích thích.",
+                "Tuổi thọ trung bình của người nghiện giảm từ 10-20 năm.",
+                "90% các vụ phạm pháp hình sự có liên quan đến người sử dụng ma túy."
+            ],
+            "image_brief": "Đồ họa thông tin (infographic) tối giản nhưng tác động mạnh. Sử dụng các biểu tượng như trái tim tan vỡ, đồng hồ cát vỡ vụn để minh họa cho các con số thống kê. Tông màu xám và xanh đậm chủ đạo."
+        },
+        {
+            "panel_id": 3,
+            "panel_name": "Mặt trong 1 - Tác hại thể chất & tinh thần",
+            "title": "Cơ Thể Tàn Phai, Tinh Thần Suy Sụp",
+            "content_points": [
+                "Não bộ tổn thương vĩnh viễn, mất khả năng kiểm soát.",
+                "Gan, thận, tim mạch bị hủy hoại.",
+                "Rối loạn lo âu, trầm cảm, hoang tưởng và ảo giác."
+            ],
+            "image_brief": "Hình ảnh ẩn dụ mạnh mẽ: một bộ não người đang bị những sợi dây gai quấn chặt, hoặc một cái cây xanh tươi đang dần khô héo từ gốc. Thể hiện sự tàn phá từ bên trong."
+        },
+        {
+            "panel_id": 4,
+            "panel_name": "Mặt trong 2 - Tác hại gia đình & xã hội",
+            "title": "Khi Bạn Gục Ngã, Cả Thế Giới Quanh Bạn Đều Đau",
+            "content_points": [
+                "Gánh nặng tài chính, kiệt quệ tình cảm cho người thân.",
+                "Mất kết nối với bạn bè, đồng nghiệp và cộng đồng.",
+                "Nguy cơ vướng vào vòng lao lý, đánh mất tương lai."
+            ],
+            "image_brief": "Một hình ảnh cảm xúc: bóng của một gia đình hạnh phúc đang đổ dài trên tường, nhưng hình thật là một người đang ngồi co ro một mình trong góc tối. Thể hiện sự cô lập và nỗi đau của người thân."
+        },
+        {
+            "panel_id": 5,
+            "panel_name": "Mặt trong 3 - Giải pháp & Hy vọng",
+            "title": "Vẫn Có Một Lối Về...",
+            "content_points": [
+                "Sự giúp đỡ luôn sẵn sàng. Đừng ngần ngại tìm kiếm.",
+                "Cai nghiện là một hành trình, không phải một cuộc chiến đơn độc.",
+                "Đường dây nóng hỗ trợ (24/7): 1900.XXXX",
+                "Trung tâm tư vấn cộng đồng: [Địa chỉ/Website]"
+            ],
+            "image_brief": "Hình ảnh một bàn tay đưa ra từ ánh sáng để nắm lấy một bàn tay khác đang ở trong bóng tối. Màu sắc chuyển dần từ tối sang sáng, với màu cam/vàng của hy vọng. Có thể thêm văn bản tiếng Việt trên ảnh: 'Luôn Có Lối Thoát'."
+        },
+        {
+            "panel_id": 6,
+            "panel_name": "Bìa sau - Kêu gọi hành động",
+            "title": "Chọn Sự Sống. Chọn Tương Lai.",
+            "content_points": [
+                "Hãy hành động trước khi quá muộn.",
+                "Chia sẻ tờ gấp này để cứu lấy một cuộc đời.",
+                "Thông tin đơn vị thực hiện: Ban Chỉ đạo Chiến dịch Cộng đồng 2025."
+            ],
+            "image_brief": "Một hình ảnh đơn giản nhưng mạnh mẽ: một mầm cây xanh đang nảy mầm từ một vùng đất khô cằn, nứt nẻ. Phía dưới có không gian trống để đặt logo của ban ngành và mã QR."
+        }
+    ]
+}
